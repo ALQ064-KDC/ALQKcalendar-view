@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T09:12:04.356087+09:00",
+  "generatedAt": "2026-12-08T10:12:04.775754+09:00",
   "records": [
     {
       "id": "Lmtje832b55alm",
@@ -1000,6 +1000,102 @@
       "status": "貸出中",
       "loanDate": "2026-09-21",
       "returnDate": "2026-09-23"
+    },
+    {
+      "id": "Lmxdze3jt97bwt",
+      "equipmentNo": "ビールサーバー-01",
+      "category": "ビールサーバー",
+      "status": "貸出中",
+      "loanDate": "2026-12-13",
+      "returnDate": "2026-12-13"
+    },
+    {
+      "id": "Lmxdze3jtd18a0",
+      "equipmentNo": "ビールサーバー-02",
+      "category": "ビールサーバー",
+      "status": "貸出中",
+      "loanDate": "2026-12-13",
+      "returnDate": "2026-12-13"
+    },
+    {
+      "id": "Lmxdze3jtmib9p",
+      "equipmentNo": "ビールサーバー-03",
+      "category": "ビールサーバー",
+      "status": "貸出中",
+      "loanDate": "2026-12-13",
+      "returnDate": "2026-12-13"
+    },
+    {
+      "id": "Lmxdze3jtvf899",
+      "equipmentNo": "ビールサーバー-04",
+      "category": "ビールサーバー",
+      "status": "貸出中",
+      "loanDate": "2026-12-13",
+      "returnDate": "2026-12-13"
+    },
+    {
+      "id": "Lmxdze3jtz6nob",
+      "equipmentNo": "ビールサーバー-05",
+      "category": "ビールサーバー",
+      "status": "貸出中",
+      "loanDate": "2026-12-13",
+      "returnDate": "2026-12-13"
+    },
+    {
+      "id": "Lmxdze3jtia1e6",
+      "equipmentNo": "ビールサーバー-06",
+      "category": "ビールサーバー",
+      "status": "貸出中",
+      "loanDate": "2026-12-13",
+      "returnDate": "2026-12-13"
+    },
+    {
+      "id": "Lmxdze3jte4vfd",
+      "equipmentNo": "ビールサーバー-07",
+      "category": "ビールサーバー",
+      "status": "貸出中",
+      "loanDate": "2026-12-13",
+      "returnDate": "2026-12-13"
+    },
+    {
+      "id": "Lmxdze3jtel9nc",
+      "equipmentNo": "ビールサーバー-08",
+      "category": "ビールサーバー",
+      "status": "貸出中",
+      "loanDate": "2026-12-13",
+      "returnDate": "2026-12-13"
+    },
+    {
+      "id": "Lmxdze3jt4n09b",
+      "equipmentNo": "ビールサーバー-09",
+      "category": "ビールサーバー",
+      "status": "貸出中",
+      "loanDate": "2026-12-13",
+      "returnDate": "2026-12-13"
+    },
+    {
+      "id": "Lmxdze3jth71g0",
+      "equipmentNo": "どぶづけ-01",
+      "category": "どぶづけ",
+      "status": "貸出中",
+      "loanDate": "2026-12-13",
+      "returnDate": "2026-12-13"
+    },
+    {
+      "id": "Lmxdze3jtcksp5",
+      "equipmentNo": "どぶづけ-02",
+      "category": "どぶづけ",
+      "status": "貸出中",
+      "loanDate": "2026-12-13",
+      "returnDate": "2026-12-13"
+    },
+    {
+      "id": "Lmxdze3jtnw6km",
+      "equipmentNo": "どぶづけ-03",
+      "category": "どぶづけ",
+      "status": "貸出中",
+      "loanDate": "2026-12-13",
+      "returnDate": "2026-12-13"
     }
   ]
 }
