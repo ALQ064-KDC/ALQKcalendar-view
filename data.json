@@ -1,5 +1,5 @@
 {
-    "generatedAt": "2026-12-30T16:33:02+09:00",
+    "generatedAt": "2026-12-30T16:42:38+09:00",
     "records": [
         {
             "id": "Lmtje832b55alm",
@@ -1110,16 +1110,16 @@
             "equipmentNo": "ビールサーバー-01",
             "category": "ビールサーバー",
             "status": "貸出中",
-            "loanDate": "2026-12-17",
-            "returnDate": "2026-12-21"
+            "loanDate": "2026-12-19",
+            "returnDate": "2026-12-20"
         },
         {
             "id": "Lmxr4dxytif1g0",
             "equipmentNo": "ビールサーバー-02",
             "category": "ビールサーバー",
             "status": "貸出中",
-            "loanDate": "2026-12-17",
-            "returnDate": "2026-12-21"
+            "loanDate": "2026-12-19",
+            "returnDate": "2026-12-20"
         },
         {
             "id": "Lmxyhbrrjox8cj",
@@ -1912,6 +1912,38 @@
             "status": "貸出中",
             "loanDate": "2027-05-16",
             "returnDate": "2027-05-16"
+        },
+        {
+            "id": "Lmy9tviwfskwr6",
+            "equipmentNo": "ワイングラス-01",
+            "category": "ワイングラス",
+            "status": "回収済み",
+            "loanDate": "2026-12-07",
+            "returnDate": "2026-12-11"
+        },
+        {
+            "id": "Lmy9tviwgepxpn",
+            "equipmentNo": "ワイングラス-02",
+            "category": "ワイングラス",
+            "status": "回収済み",
+            "loanDate": "2026-12-07",
+            "returnDate": "2026-12-11"
+        },
+        {
+            "id": "Lmy9tviwgflcfv",
+            "equipmentNo": "ワイングラス-03",
+            "category": "ワイングラス",
+            "status": "回収済み",
+            "loanDate": "2026-12-07",
+            "returnDate": "2026-12-11"
+        },
+        {
+            "id": "Lmy9tviwg3tvo3",
+            "equipmentNo": "ワイングラス-04",
+            "category": "ワイングラス",
+            "status": "回収済み",
+            "loanDate": "2026-12-07",
+            "returnDate": "2026-12-11"
         }
     ],
     "vehicles": [
