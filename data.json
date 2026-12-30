@@ -1,5 +1,5 @@
 {
-    "generatedAt": "2026-12-30T15:31:29+09:00",
+    "generatedAt": "2026-12-30T16:21:49+09:00",
     "records": [
         {
             "id": "Lmtje832b55alm",
@@ -1241,5 +1241,20 @@
             "loanDate": "2027-02-21",
             "returnDate": "2027-02-21"
         }
-    ]
+    ],
+    "vehicles": [
+        {
+            "id": "Vmy9se5vpywccm",
+            "name": "赤タウンエース"
+        },
+        {
+            "id": "Vmy9sexltza3ic",
+            "name": "白バン"
+        },
+        {
+            "id": "Vmy9sg2yo3pca4",
+            "name": "軽営業車"
+        }
+    ],
+    "vehicleReservations": []
 }
