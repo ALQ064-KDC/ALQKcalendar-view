@@ -1,5 +1,5 @@
 {
-    "generatedAt": "2026-12-30T16:28:34+09:00",
+    "generatedAt": "2026-12-30T16:29:20+09:00",
     "records": [
         {
             "id": "Lmtje832b55alm",
@@ -1336,6 +1336,102 @@
             "status": "貸出中",
             "loanDate": "2027-03-06",
             "returnDate": "2027-03-06"
+        },
+        {
+            "id": "Lmy9tef1id5he3",
+            "equipmentNo": "ビールサーバー-01",
+            "category": "ビールサーバー",
+            "status": "貸出中",
+            "loanDate": "2027-03-17",
+            "returnDate": "2027-03-17"
+        },
+        {
+            "id": "Lmy9tef1i3y454",
+            "equipmentNo": "ビールサーバー-02",
+            "category": "ビールサーバー",
+            "status": "貸出中",
+            "loanDate": "2027-03-17",
+            "returnDate": "2027-03-17"
+        },
+        {
+            "id": "Lmy9tef1izqm3j",
+            "equipmentNo": "ビールサーバー-03",
+            "category": "ビールサーバー",
+            "status": "貸出中",
+            "loanDate": "2027-03-17",
+            "returnDate": "2027-03-17"
+        },
+        {
+            "id": "Lmy9tef1iuqzzs",
+            "equipmentNo": "ビールサーバー-04",
+            "category": "ビールサーバー",
+            "status": "貸出中",
+            "loanDate": "2027-03-17",
+            "returnDate": "2027-03-17"
+        },
+        {
+            "id": "Lmy9tef1i5zcmm",
+            "equipmentNo": "ビールサーバー-05",
+            "category": "ビールサーバー",
+            "status": "貸出中",
+            "loanDate": "2027-03-17",
+            "returnDate": "2027-03-17"
+        },
+        {
+            "id": "Lmy9tef1imc08w",
+            "equipmentNo": "ビールサーバー-06",
+            "category": "ビールサーバー",
+            "status": "貸出中",
+            "loanDate": "2027-03-17",
+            "returnDate": "2027-03-17"
+        },
+        {
+            "id": "Lmy9tef1ip4nn2",
+            "equipmentNo": "ビールサーバー-07",
+            "category": "ビールサーバー",
+            "status": "貸出中",
+            "loanDate": "2027-03-17",
+            "returnDate": "2027-03-17"
+        },
+        {
+            "id": "Lmy9tef1i5remz",
+            "equipmentNo": "ビールサーバー-08",
+            "category": "ビールサーバー",
+            "status": "貸出中",
+            "loanDate": "2027-03-17",
+            "returnDate": "2027-03-17"
+        },
+        {
+            "id": "Lmy9tef1iymmef",
+            "equipmentNo": "ビールサーバー-09",
+            "category": "ビールサーバー",
+            "status": "貸出中",
+            "loanDate": "2027-03-17",
+            "returnDate": "2027-03-17"
+        },
+        {
+            "id": "Lmy9tef1imo6r2",
+            "equipmentNo": "どぶづけ-01",
+            "category": "どぶづけ",
+            "status": "貸出中",
+            "loanDate": "2027-03-17",
+            "returnDate": "2027-03-17"
+        },
+        {
+            "id": "Lmy9tef1i7wx7x",
+            "equipmentNo": "どぶづけ-02",
+            "category": "どぶづけ",
+            "status": "貸出中",
+            "loanDate": "2027-03-17",
+            "returnDate": "2027-03-17"
+        },
+        {
+            "id": "Lmy9tef1iv1zbi",
+            "equipmentNo": "どぶづけ-03",
+            "category": "どぶづけ",
+            "status": "貸出中",
+            "loanDate": "2027-03-17",
+            "returnDate": "2027-03-17"
         }
     ],
     "vehicles": [
